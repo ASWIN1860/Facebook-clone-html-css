@@ -1,0 +1,162 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.header{
+    background-color:	#3b5998;
+    width: 100%;
+    height:13vh;
+    display: flex;
+    position: relative;
+    align-items: center;
+}
+.headerlogo{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    font-size: 40px;
+    padding-left: 100px;
+    padding-top: 2px;
+
+}
+.authlabels{
+   text-align: right;
+   padding-top: 17px;
+   padding-left: 48%;
+   
+}
+.auth{
+  padding: 15px;
+  padding-top: 28px;
+}
+.btn{
+    color: white;
+    background-color: #657baa;
+    padding-left: 9px;
+    padding-right: 9px;
+    font-weight:800;
+    margin-left: 20px;
+    padding-top: 4px;
+    padding-bottom: 3px;
+}
+.main-body{
+    background:linear-gradient(to top, rgb(228, 230, 235)30%,#F9FAFC 90%);
+    width: 100%;
+    height:648px;
+}
+.left-section{
+    width: 50%;
+    float: left;
+    padding-left: 110px;
+    padding-top: 90px;
+    box-sizing: border-box;
+}
+.right-section{
+    float: right;
+    width: 50%;
+}
+.intro{
+    font-weight: bold;
+    padding-top: 2px;
+    font-size: 32px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.image{
+    width: 100%;
+    padding-right: 20px;
+    padding-top: 30px;
+}
+.signup{
+    padding-top: 90px;
+    padding-left: 130px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.join{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: lighter;
+    padding-left: 130px;
+}
+.reg{
+    padding-top: 20px;
+    padding-left:3px;
+    width: 100%;
+    height: 43vh;
+}
+td{
+    text-align: end;
+}
+.description{
+    text-align: left;
+    font-size: 14px;
+    padding-left: 15px;
+}
+.description a{
+    text-decoration: none;
+    
+}
+.submit{
+    text-align: left;
+    padding-left: 14px;
+    font-weight:bolder;
+}
+button{
+    color: white;
+    background-color:#6CA44D;
+    padding-left: 7px;
+    padding-right: 7px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    font-weight: bold;
+}
+table label{
+    font-family: system-ui;
+    color:#324a7e;
+    font-weight: bold;
+    font-size: small;
+    padding-left: 110px;
+}
+ #l1,#l2{
+    color:rgba(255, 255, 255, 0.593);
+    font-family: verdana;
+    font-size: 12px;
+    font-weight: lighter;
+}
+#l2{
+    padding-left:53px;
+}
+.text{
+    color:rgba(255, 255, 255, 0.593) ;
+    font-size: 12px;
+    font-family: verdana;
+    font-weight: lighter;
+    padding-left: 75px;
+}
+input,select{
+    float: left;
+    padding-left: 20px;
+    padding: 5px;
+    margin-left: 15px;
+}
+td input{
+    width:360px;
+}
+.line{
+    padding-left:155px;
+    color: rgb(190, 184, 176);
+}
+.end{
+    font-weight: 600;
+    color: rgb(113, 112, 112);
+    padding-left: 220px;
+    padding-top: 15px;
+    font-size:medium;
+    font-family: verdana;
+}
+span{
+    color: #36579e;
+}
+
+   
+
+
+
